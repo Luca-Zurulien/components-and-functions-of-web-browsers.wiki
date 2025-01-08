@@ -1,16 +1,12 @@
-You enter a website URL in the browser.
+Domain Resolution: The browser translates the domain name into an IP address using a DNS.
 
-The browser translates the domain name into an IP address using a DNS.
+Server Connection: It connects to the server at that IP address.
 
-It connects to the server at that IP address.
+Secure Communication: If it's HTTPS, the browser sets up a secure, encrypted connection using TLS/SSL.
 
-If it's HTTPS, it sets up a secure, encrypted connection using TLS/SSL.
+Request and Response: The browser sends a request for the webpage, and the server responds with the webpage's data (HTML, images, etc.).
 
-The browser sends a request for the webpage.
-
-The server responds with the webpage's data (HTML, images, etc.).
-
-The browser processes and displays the content.
+Content Rendering: The browser processes and displays the content.
 
 ![https](https://github.com/user-attachments/assets/27be572e-8a6c-4ecd-812b-0c233236c37e)
 
