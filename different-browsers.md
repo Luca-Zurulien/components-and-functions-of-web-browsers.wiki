@@ -37,6 +37,7 @@ Pros:
 Fast and efficient, built on Chromium (like Chrome).
 Excellent features like vertical tabs, built-in PDF reader, and good performance.
 Integrated with Microsoft services (e.g., Office, OneDrive).
+Offers three levels of tracking prevention (Basic, Balanced, and Strict), making it easy to control how much data websites can collect.
 made for windows users
 Cons:
 Microsoft’s aggressive promotion of Edge can feel intrusive.
