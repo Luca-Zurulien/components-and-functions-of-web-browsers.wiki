@@ -37,6 +37,7 @@ Pros:
 Fast and efficient, built on Chromium (like Chrome).
 Excellent features like vertical tabs, built-in PDF reader, and good performance.
 Integrated with Microsoft services (e.g., Office, OneDrive).
+made for windows users
 Cons:
 Microsoft’s aggressive promotion of Edge can feel intrusive.
 Limited extension library compared to Chrome.
